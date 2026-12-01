@@ -987,6 +987,12 @@ h1, h2, h3, h4, .ct-name, .pkg-main, .tp-title, .tc h3, .tc .p, .facts dd, .pkg-
   width: 100%;
   height: 100%;
 }
+.ct-media.card-slider {
+  position: absolute;
+  inset: var(--bezel, 0);
+  width: auto;
+  height: auto;
+}
 .drawer-slider:not([hidden]) {
   display: block;
 }
